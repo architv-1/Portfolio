@@ -156,14 +156,14 @@ export default function HeroSection({ onNavigate }) {
               className="inline-flex items-center gap-3 rounded-full py-1 pr-3 text-[#FFFFFF] hover:opacity-90 transition-opacity"
             >
               <img
-                src="/images/avatar-hoodie.webp"
+                src="/images/avatar-thoughtful.webp"
                 alt=""
                 width="36"
                 height="36"
                 className="w-9.5 h-9.5 rounded-full object-cover object-center ring-2 ring-[#FFFAF5]/60 bg-[#F5EDE6]"
               />
-              <span className="font-display font-semibold text-sm sm:text-base tracking-tight">
-                {PERSONAL_INFO.firstName}
+              <span className="font-display font-extrabold text-lg sm:text-lg tracking-tight">
+                {PERSONAL_INFO.fullName}
               </span>
             </a>
 

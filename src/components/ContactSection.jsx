@@ -200,7 +200,7 @@ export default function ContactSection({ onNavigate }) {
                 <a
                   href={PERSONAL_INFO.resumePdfUrl}
                   download={PERSONAL_INFO.resumeFileName}
-                  className="inline-flex items-center gap-2 rounded-full bg-[#E98A33] text-[#0E0E0E] px-5 py-3 text-xs font-mono uppercase tracking-wider font-semibold hover:bg-[#FFFAF5] transition-colors"
+                  className="inline-flex items-center gap-2 rounded-full bg-[#E98A33] text-[#ffffff] px-5 py-3 text-xs font-mono uppercase tracking-wider font-semibold hover:bg-[#FFFAF5] hover:text-[#000000] transition-colors"
                 >
                   <FileDown size={15} aria-hidden="true" />
                   <span>Resume PDF</span>
@@ -329,7 +329,7 @@ export default function ContactSection({ onNavigate }) {
                 className="group inline-flex items-center gap-3 rounded-full bg-[#FFFAF5] text-[#0E0E0E] pl-6 pr-2 py-2 text-sm font-semibold hover:bg-[#FFFFFF] transition-colors"
               >
                 <span>Compose Email</span>
-                <span className="w-8 h-8 rounded-full bg-[#E98A33] text-[#0E0E0E] flex items-center justify-center transition-transform duration-200 group-hover:translate-x-0.5">
+                <span className="w-8 h-8 rounded-full bg-[#E98A33] text-[#ffffff] flex items-center justify-center transition-transform duration-200 group-hover:translate-x-0.5">
                   <ArrowRight size={15} aria-hidden="true" />
                 </span>
               </button>
@@ -346,28 +346,8 @@ export default function ContactSection({ onNavigate }) {
           </div>
         </div>
 
-        {/* Bottom Scroll-Growing ARCHIT Wordmark */}
-        <div
-          ref={wordmarkWrapRef}
-          className="pt-5 pb-1 flex flex-col gap-1"
-        >
-          <div className="flex justify-end">
-            <a
-              href="#top"
-              onClick={(e) => {
-                if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
-                e.preventDefault();
-                onNavigate('#top');
-              }}
-              className="inline-flex items-center gap-2 font-mono text-xs text-[#FFFAF5]/80 hover:text-[#E98A33] transition-colors py-1"
-            >
-             
-             
-            </a>
-          </div>
-
-          
-        </div>
+  
+        
       </div>
     </footer>
   );

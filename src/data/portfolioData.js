@@ -23,8 +23,8 @@ export const PERSONAL_INFO = {
 };
 
 export const NAV_LINKS = [
-  { label: 'Work', href: '#work' },
   { label: 'About', href: '#about' },
+  { label: 'Work', href: '#work' },
   { label: 'Experience', href: '#experience' },
   { label: 'Contact', href: '#contact' },
 ];
@@ -79,23 +79,23 @@ export const PROJECTS = [
     repoLabel: 'View Repository',
   },
   {
-    id: 'veritalk',
+    id: 'gtavi',
     index: '03',
-    title: 'VeriTalk AI — Interview Intelligence',
-    subtitle: '1:1 WebRTC Video Room & Stylometric AI Telemetry Platform',
+    title: 'GTA VI — Interactive Landing Page',
+    subtitle: 'Cinematic Multi-Layer GSAP Cursor Parallax & UI Showcase',
     year: '2026',
     description:
-      'A human-in-the-loop technical interview platform combining peer-to-peer WebRTC video communication, asynchronous Socket.IO room telemetry, live browser speech-to-text transcription, and a Python FastAPI stylometric engine evaluating GPT-2 perplexity, burstiness, and response latency.',
+      'A GTA VI-inspired interactive landing experience built to explore modern editorial UI design, layered visual depth, and responsive GSAP motion. Features mouse-driven multi-layer parallax across sky, background, and foreground typography.',
     highlights: [
-      '1:1 peer-to-peer WebRTC video & audio streaming with Split and Focus PiP layouts',
-      'Real-time Node.js + Socket.IO signaling bridge for question dispatch and transcripts',
-      'Python FastAPI integrity engine scoring response latency and stylometric signals',
+      'Multi-layer GSAP cursor parallax translating sky, background, and hero typography at distinct speeds',
+      'Fine-pointer detection and clean listener lifecycle management with matchMedia',
+      'Responsive editorial layout and typography styled with Tailwind CSS',
     ],
-    tech: ['React 19', 'Node.js', 'Socket.IO', 'WebRTC / PeerJS', 'FastAPI', 'GPT-2 Stylometry'],
-    image: '/images/veritalk-ui.webp',
-    imageAlt: 'VeriTalk AI Recruiter Cockpit displaying live room status, split video grid, and integrity guard',
+    tech: ['React.js', 'GSAP', 'Tailwind CSS', 'JavaScript (ES6+)'],
+    image: '/images/GTAVI.png',
+    imageAlt: 'GTA VI interactive landing page featuring multi-layer GSAP parallax',
     repoUrl: 'https://github.com/architv-1',
-    repoLabel: 'GitHub Profile',
+    repoLabel: 'View on GitHub',
   },
 ];
 
