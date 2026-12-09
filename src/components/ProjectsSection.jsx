@@ -294,7 +294,6 @@ export default function ProjectsSection() {
                           <img
                             src={activeSrc}
                             alt={activeAlt}
-                            loading="lazy"
                             decoding="async"
                             className="w-full aspect-[16/10] object-cover object-top transition-transform duration-700 ease-out group-hover:scale-[1.06]"
                           />
