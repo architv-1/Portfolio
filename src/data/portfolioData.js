@@ -92,7 +92,7 @@ export const PROJECTS = [
       'Responsive editorial layout and typography styled with Tailwind CSS',
     ],
     tech: ['React.js', 'GSAP', 'Tailwind CSS', 'JavaScript (ES6+)'],
-    image: '/images/GTAVI.png',
+    image: '/images/image.png',
     imageAlt: 'GTA VI interactive landing page featuring multi-layer GSAP parallax',
     repoUrl: 'https://github.com/architv-1',
     repoLabel: 'View on GitHub',
