@@ -139,7 +139,7 @@ export default function HeroSection({ onNavigate }) {
   return (
     <header
       ref={heroRef}
-      className="hero-orange-surface px-2.5 pt-2.5 sm:px-3.5 sm:pt-3.5 lg:px-4 lg:pt-4 pb-0 min-h-screen lg:h-screen lg:min-h-[580px] lg:max-h-[960px] flex flex-col w-full overflow-hidden"
+      className="hero-orange-surface px-0 pt-2.5 sm:pt-3.5 lg:pt-4 pb-0 min-h-screen lg:h-screen lg:min-h-[580px] lg:max-h-[960px] flex flex-col w-full overflow-hidden"
     >
       <h1 className="sr-only">
         {PERSONAL_INFO.fullName} — {PERSONAL_INFO.role}
