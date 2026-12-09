@@ -94,6 +94,7 @@ export const PROJECTS = [
     tech: ['React.js', 'GSAP', 'Tailwind CSS', 'JavaScript (ES6+)'],
     image: '/images/gtavi.webp',
     imageAlt: 'GTA VI interactive landing page featuring multi-layer GSAP parallax',
+    liveUrl: 'https://gta-vi-theme.vercel.app/',
     repoUrl: 'https://github.com/architv-1',
     repoLabel: 'View on GitHub',
   },
