@@ -6,7 +6,7 @@ export default function EducationSection() {
     <section
       id="education"
       aria-labelledby="education-heading"
-      className="bg-[var(--color-cream)] text-[#0E0E0E] py-20 sm:py-28 lg:py-32 px-5 sm:px-8 lg:px-14"
+      className="bg-[var(--color-cream)] text-[#0E0E0E] pt-20 sm:pt-28 lg:pt-32 pb-10 sm:pb-14 lg:pb-16 px-5 sm:px-8 lg:px-14"
     >
       <div className="max-w-7xl mx-auto">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-14">
